@@ -23,7 +23,7 @@
 
 | Dashboard | History | Calendar |
 | :---: | :---: | :---: |
-| ![Dashboard](screenshots/dashboard.png) | ![History](screenshots/history.png) | ![Calendar](screenshots/calendar.png) |
+| ![Dashboard](screenshots/dashboard.png) | ![History](screenshots/history.png) | ![Calendar](screenshots/progression.png) |
 
 ---
 
