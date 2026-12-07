@@ -19,14 +19,6 @@
 
 ---
 
-## 📸 Screenshots (Mobile View)
-
-| Dashboard | History | Calendar |
-| :---: | :---: | :---: |
-| ![Dashboard](screenshots/dashboard.png) | ![History](screenshots/history.png) | ![Calendar](screenshots/progression.png) |
-
----
-
 <a name="android-application"></a>
 ## 📱 Android Application
 
